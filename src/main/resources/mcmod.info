@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "mobhealthbar",
+    "name": "Mob Health Bar / 怪物血量条",
+    "description": "在屏幕正上方用原版 Boss 血条（凋零血条同款贴图、红色）显示附近怪物的血量，含百分比与最近一次伤害；/sethbar show|hide 永久开关。纯客户端，服务器不用装。",
+    "version": "1.1.0",
+    "mcversion": "1.12.2",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Ameyuh"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
