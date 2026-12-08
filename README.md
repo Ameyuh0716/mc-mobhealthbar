@@ -98,7 +98,7 @@ Minecraft **1.12.2 Forge 客户端 Mod**：把附近怪物的血量用**原版 B
 
 1. 确认客户端是 **Forge 1.12.2**（14.23.5.2854 或 2860）
 2. 把 `MobHealthBar-1.1.0.jar` 放进 `.minecraft/mods`
-   （Releases 下载的是这个 ASCII 名；本地构建产物叫 `[怪物血量条]MobHealthBar-1.1.0.jar`，两个名字都能用）
+   （Releases 下载的是这个 ASCII 名；本地构建产物叫 `[雨模组][怪物血量条]MobHealthBar-1.1.0.jar`，两个名字都能用）
 3. 启动游戏，进世界后屏幕上方就会出现血条；`V` 开关，`/sethbar hide` 永久隐藏
 
 > 同一个 modid 只能有一个 jar，升级时请先删掉旧版本，否则 FML 会因重复 mod 启动失败。
@@ -112,7 +112,7 @@ Minecraft **1.12.2 Forge 客户端 Mod**：把附近怪物的血量用**原版 B
 ```bash
 export JAVA_HOME=/path/to/jdk8
 ./gradlew build --offline      # 首次需要联网拉 ForgeGradle / 反混淆映射
-# 产物：build/libs/[怪物血量条]MobHealthBar-<version>.jar
+# 产物：build/libs/[雨模组][怪物血量条]MobHealthBar-<version>.jar
 ```
 
 `reobfJar` 是必须的：MCP 名要重新映射成运行时 srg 名（`func_110143_aJ` 之类），否则进游戏会 `NoSuchMethodError`。
